@@ -1,6 +1,6 @@
 Welcome to the UberEATS wiki!
 
-![simulator screen shot - iphone x - 2018-07-28 at 00 58 58](https://user-images.githubusercontent.com/18454151/43353257-8a79277a-9201-11e8-9062-3d92646e1eab.png)
+![simulator screen shot - iphone x - 2018-07-28 at 00 58 58](https://user-images.githubusercontent.com/18454151/43353257-8a79277a-9201-11e8-9062-3d92646e1eab.png | height=300)
 
 ![simulator screen shot - iphone x - 2018-07-28 at 01 00 19](https://user-images.githubusercontent.com/18454151/43353259-a2ead470-9201-11e8-8d13-13a26a703a43.png)
 
